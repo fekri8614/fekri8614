@@ -1,6 +1,6 @@
 
 ### Hi there 👋
- - 🌱 I'm currently learning Flutter
+ - 🌱 I'm currently learning Backend
  - 👯 I love teamwork!
  - 📪 Connect me:
 
