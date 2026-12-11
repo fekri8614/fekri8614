@@ -1,6 +1,6 @@
 
 ### Hi there 👋
- - 🌱 I'm currently learning Backend
+ - 🌱 I'm currently learning Product Development
  - 👯 I love teamwork!
  - 📪 Connect me:
 
